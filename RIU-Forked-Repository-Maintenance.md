@@ -81,7 +81,7 @@ $ git merge upstream/master
 
 ### 3.4 Push to GitHub
 
-Eventually to push your changes into GitHub, you need to type the following lines in git:
+Eventually, to push your changes into your GitHub account, you need to type the following lines in git:
 
 ```
 $ git push origin master
