@@ -32,7 +32,7 @@ Note: We asssume that you have al the previous requirements.
 
 ### 3.1 Remote
 
-- Remotes check where is your git repository. Open git (bash) and then type:
+- Remotes check where is your git repository or *origin repository*. Open git (bash) and then type:
 
 
 
@@ -43,7 +43,7 @@ $ git remote -v
 
 ### 3.2 Upstream
 
-- Secondly, we need the original (origin) repository, so we look for, in this case is https://github.com/reyzaguirre/st4gi. Then go to *clone or download* and then click on the clipboard to copy the https link. 
+- Secondly, we need the *upstream or original repository*, so we look for, in this case is https://github.com/reyzaguirre/st4gi. Then go to *clone or download* and then click on the clipboard to copy the https link. 
 
 
 <!-- ![Fig. 1.3](img/git_repo_httpslink.jpg) -->
