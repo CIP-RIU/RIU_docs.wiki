@@ -34,8 +34,6 @@ Note: We asssume that you have al the previous requirements.
 
 - Remotes check where is your git repository or *origin repository*. Open git (bash) and then type:
 
-
-
 ``` 
 $ git remote -v
 ```
@@ -55,7 +53,7 @@ $ git remote add upstream https://github.com/reyzaguirre/st4gi.git
 $ git remote -v
 ```
 
-What we basically do here is setting up the origin repository (our copy) and the *upstream* repository, which is the st4gi reyzaguire's repository which has new features that we want to merge in our repository.
+What we basically do here is setting up the *upstream* repository, which is the st4gi reyzaguire's repository which has new features that we want to merge in our repository.
 
 <!-- ![Fig. 1.4](img/git_remote_2.jpg) -->
 
