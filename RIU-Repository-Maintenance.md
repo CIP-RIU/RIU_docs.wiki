@@ -84,7 +84,7 @@ $ git merge upstream/master
 Eventually to push your changes into GitHub, you need to type the following lines in git:
 
 ```
-$ git push origin to master
+$ git push origin master
 ```
 Note: In case of asking for credentials, write them in the console. 
 
