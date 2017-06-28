@@ -24,7 +24,7 @@ For this purpose, we need
 <!-- ![Fig. 1.1](img/fork.png) -->
 
 
-## 3 Update your fork repostiroy
+## 3 Update your forked repositiroy
 
 Frequently, to work with the lastest commits from the original repository, we should be updating our *forks*. For this reason, we are going to give some useful git commands to trace and update new changes. 
 
