@@ -14,7 +14,7 @@ One of the basic steps is **fork** repositories. Our collaborators from other un
 
 For this purpose, we need
 
-- Go to a particular repository that you want to copy. For example st4gi repository of Raul Eyzaguirre: https://github.com/reyzaguirre/st4gi
+- Go to a particular repository that you want to copy. For example **st4gi** repository of Raul Eyzaguirre: https://github.com/reyzaguirre/st4gi
 
 - Click on the *fork* button which appear in the right corner.
 
