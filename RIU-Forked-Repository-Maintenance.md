@@ -1,4 +1,4 @@
-# RIU Repository Maintenance
+Simple steps of How to mantain forked repositories
 
 ## 1 Introduction
 
