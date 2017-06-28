@@ -1,4 +1,4 @@
-RIU Repository Maintenance
+# RIU Repository Maintenance
 
 ## 1 Introduction
 
@@ -10,7 +10,7 @@ This tutorial provides an easy introduction to use **Git** and **GitHub** for re
  
 ## 2 Fork repositories from GitHub
 
-One of the basic steps is *fork* packages. Our collaborators from other units at CIP commonly use packages together with Github to work with riu projects. A *Fork* is a copy of a particular repository. When you *fork* a package you preserve the original one and make changes in your copy. 
+One of the basic steps is **fork** repositories. Our collaborators from other units at CIP commonly use packages together with Github to work with riu projects. A *Fork* is a copy of a particular repository. When you *fork* a package you preserve the original one and make changes in your own. 
 
 For this purpose, we need
 
@@ -32,7 +32,9 @@ Note: We asssume that you have al the previous requirements.
 
 ### 3.1 Remote
 
-- First, check where is your git repository. Open git (bash) and then type:
+- Remotes check where is your git repository. Open git (bash) and then type:
+
+
 
 ``` 
 $ git remote -v
