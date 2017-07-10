@@ -19,7 +19,13 @@ git remote -v
 git add .
 ```
 
-3.- git commit -m "My commit comment about this files"
+3.- Commit files
+
+```
+git commit -m
+```
+
+4.- Push to the GitHub origin
 
 ```
 git push origin master
