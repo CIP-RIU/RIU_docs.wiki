@@ -1,6 +1,6 @@
 # Git commit and push
 
-There are few cases when we need to commit and push files using the console (gitbash). 
+There are few cases when we need to commit and push files using the console (gitbash). Two cases specifically:
 
 - Do exists large number of files.
 - Do exists heavy files (files > 5 MB)
