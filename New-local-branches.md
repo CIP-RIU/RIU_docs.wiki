@@ -7,26 +7,26 @@ Further details, here more information: [Git tutorial: Manage branches](https://
 
 - The first step consist on checking the current branches:
 
-`git branch -v`
+<pre>$ git branch -v </pre>
 
 - Create a new branch
 
-`git branch new_branch_name`
+<pre>$ git branch new_branch_name </pre>
 
 - Check again to see what are my branches and which is the current used branch (denoted by *)
 
-`git branch -v`
+<pre>$ git branch -v </pre>
 
 - Later, switch to the new branch named _new_branch_name_
 
-`git checkout new_branch_name`
+<pre>$ git checkout new_branch_name </pre>
 
 - Push to Github
 
-`git push origin new_branch_name`
+ <pre>$ git push origin new_branch_name </pre>
 
-- Update changes from _master_ to _new_brach_
-
+- Update changes from _master_ to _new_brach_ (Pending)
+- Rebase and Merge branches. (Pending)
 
 
 
