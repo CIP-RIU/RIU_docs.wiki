@@ -79,7 +79,14 @@ $ git merge upstream/master
 <!-- ![Fig. 1.6](img/git_merge.jpg) -->
 
 
-### 3.4 Push to GitHub
+### 3.4 Git Commit 
+After modifying a couple of files (due merges or changes), we need to commit our files. We use:
+
+```
+$ git commit -m "some changes has been made"
+```
+
+### 3.5 Push to GitHub
 
 Eventually, to push your changes into your GitHub account, you need to type the following lines in git:
 
