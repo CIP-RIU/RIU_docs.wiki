@@ -5,17 +5,20 @@ The purpose of this feature consists on developing new fielbook which are not fa
 
 For this reason, HIDAP now includes two new features:  **Add Factor** and **Add sub samples**. Below an explanation on how to use them:
 
-- Add Factor 
+- **Add Factor** 
 
 Step 1: Click in the checkbox `Add Factor`
-Step 2: Write  `Combine Factor Name`. For example: Drought
-Step 3: Write  `Type levels of factors (separated by commas ',')` the level of the combine factor: deficit, normal, terminal.  
 
-- Add sub samples
+Step 2: Type in `Combine Factor Name`. For example: Drought
+
+Step 3: Type in `Type levels of factors (separated by commas ',')` the level of the combine factor: deficit, normal, terminal.  
+
+- **Add sub samples**
 
 Step 1: Click in the checkbox `Add sub samples`
+
 Step 2: In `Enter samples` step up/down the number of samples for each genotype.
 
-- Work with both
+- *Work with both*
 
-There are some cases that plant breeders would need both at the same time. As result you can combine pressing the 2 checkboxes. 
+There are some cases that plant breeders would need both at the same time. As result you can combine pressing the 2 checkboxes in the order that you want. 
