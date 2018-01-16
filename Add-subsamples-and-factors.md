@@ -1,7 +1,7 @@
 ### Factors and Sub samples
 
 ***
-The purpose of this feature consists on developing new fielbook which are not factorial designs, but experiments such as CRD, RCBD, Augmented block design, among others that will be evaluated under different levels of factor or treament. For instance, a RCBD experiment that would be evaluated under different levels of irrigations such as `terminal drough`, `normal irrigation` and `deficit of irrigation`. Additionally, we introduce `sub sample`s  in case they may analyze individual (plant) and whole group (genotypes) effects. 
+The purpose of this feature consists on developing new fiel trials (aka excel field books) which are not factorial designs, but experiments such as CRD, RCBD, Augmented block design, among others that will be evaluated under different levels of factor or treament. For instance, a RCBD experiment that would be evaluated under different levels of irrigations such as `terminal drough`, `normal irrigation` and `deficit of irrigation`. Additionally to this, we introduce `sub sample`s in case they might analyze individual (plant) and whole group (genotypes) effects. 
 
 For this reason, HIDAP now includes two new features:  **Add Factor** and **Add sub samples**. Below an explanation on how to use them:
 
