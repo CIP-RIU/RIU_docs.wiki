@@ -13,3 +13,5 @@ Here a complete list of all useful Shiny-based packages:
 
 * ShinycustomLoaders: https://github.com/emitanaka/shinycustomloader
 
+* shinyWidgets: https://github.com/dreamRs/shinyWidgets https://dreamrs.github.io/shinyWidgets/index.html
+
