@@ -1,9 +1,9 @@
 While we developing or enhancing in-house tools, we face two situations:
 
 1. Create an stable version,
-2. Based on the stable version, make improvement with new changes for next releases.
+2. Based on the stable version, make improvements with new changes for next releases.
 
-Further details, here more information: [Git tutorial: Manage branches](https://nicercode.github.io/git/branches.html)
+According to this, we create this guidelines:
 
 - The first step consist on checking the current branches:
 
@@ -29,5 +29,6 @@ Further details, here more information: [Git tutorial: Manage branches](https://
 - Rebase and Merge branches. (Pending)
 
 
+* Further details, here more information: [Git tutorial: Manage branches](https://nicercode.github.io/git/branches.html)
 
 
