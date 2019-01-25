@@ -28,7 +28,7 @@ According to this, we create this guidelines:
 - Update changes from _master_ to _new_brach_ (Pending)
 - Rebase and Merge branches. (Pending)
 
-
-* Further details, here more information: [Git tutorial: Manage branches](https://nicercode.github.io/git/branches.html)
+## References
+Further details, here more information: [Git tutorial: Manage branches](https://nicercode.github.io/git/branches.html)
 
 
