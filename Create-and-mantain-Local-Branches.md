@@ -25,12 +25,15 @@ According to this, we create this guidelines:
 
  <pre>$ git push origin new_branch_name </pre>
 
-- Update changes from _master_ to _new_brach_ (Pending)
-- Rebase and Merge branches. (Pending)
 
 - Pull branch changes (from Github) to local branch (PC)
 
-<pre>$ git pull origin other-branch </pre>
+<pre>$ git pull origin local-branch </pre>
+
+
+- Update changes from _master_ to _new_brach_ (Pending)
+- Rebase and Merge branches. (Pending)
+
 
 
 ## References
