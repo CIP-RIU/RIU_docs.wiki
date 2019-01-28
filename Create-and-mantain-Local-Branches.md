@@ -28,6 +28,11 @@ According to this, we create this guidelines:
 - Update changes from _master_ to _new_brach_ (Pending)
 - Rebase and Merge branches. (Pending)
 
+- Pull branch changes (from Github) to local branch (PC)
+
+<pre>$ git pull origin other-branch </pre>
+
+
 ## References
 Further details, here more information: [Git tutorial: Manage branches](https://nicercode.github.io/git/branches.html)
 
